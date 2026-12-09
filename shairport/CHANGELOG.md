@@ -1,3 +1,7 @@
+# 1.1.3
+
+- Updated `shairport-sync` to v5.8.1
+
 # 1.1.2
 
 - Added renovate workflow
