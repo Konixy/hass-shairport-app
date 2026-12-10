@@ -1,4 +1,4 @@
-FROM mikebrady/shairport-sync:5.8.1
+FROM mikebrady/shairport-sync:5.8.2
 
 RUN apk add --no-cache jq alsa-plugins-pulse
 
