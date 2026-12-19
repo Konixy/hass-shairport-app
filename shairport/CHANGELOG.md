@@ -1,3 +1,7 @@
+# 1.1.4
+
+- Updated `shairport-sync` to v5.8.2
+
 # 1.1.3
 
 - Updated `shairport-sync` to v5.8.1
